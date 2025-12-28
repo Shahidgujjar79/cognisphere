@@ -1,0 +1,10 @@
+gradio>=6.0.0
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+pypdf
+faiss-cpu
+sentence-transformers
+langchain-core
+langchain-text-splitters
